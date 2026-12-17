@@ -9,14 +9,14 @@ window.VITTORIA = {
     facebook: "Vittoriacare"
   },
 
-  // Datos de transferencia (FICTICIOS para la demo)
+  // Datos de transferencia DE EJEMPLO (se reemplazan por los reales al lanzar)
   banco: {
-    banco: "Banco de Chile",
+    banco: "Banco Ejemplo",
     tipo: "Cuenta Corriente",
-    numero: "00-123-45678-09",
-    titular: "Vittoria Care Enfermería SpA",
-    rut: "76.404.219-2",
-    email: "pagos@vittoriacare.cl"
+    numero: "0000-0000-00",
+    titular: "Vittoria Enfermería (ejemplo)",
+    rut: "11.111.111-1",
+    email: "pagos@ejemplo.cl"
   },
 
   servicios: {

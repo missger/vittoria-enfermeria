@@ -273,6 +273,7 @@ input.is-bad, select.is-bad { border-color: var(--bad); }
 .pay-box { border: 2px solid var(--teal-100); border-radius: var(--r); padding: 14px 16px; }
 .pay-box-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .pay-box-head h4 { margin: 0; color: var(--navy); text-transform: none; letter-spacing: 0; font-size: 1.05rem; }
+.ej { font-size: .7rem; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; background: #FFE9C7; color: #9A5B07; padding: 2px 8px; border-radius: 999px; vertical-align: 2px; margin-left: 6px; }
 .copy-list { margin: 10px 0 0; display: grid; gap: 6px; }
 .copy-row { display: grid; grid-template-columns: 130px 1fr auto; align-items: center; gap: 10px; padding: 8px 10px; border-radius: var(--r-sm); background: var(--cream); }
 .copy-row dt { font-size: .82rem; color: var(--muted); font-weight: 700; }
