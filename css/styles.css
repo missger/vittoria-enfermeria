@@ -115,13 +115,11 @@ p { margin: 0 0 1em; }
 .car-pause { border: 0; background: none; color: var(--navy); font-size: .72rem; cursor: pointer; padding: 2px 4px; margin-left: 2px; }
 .pill-reembolso { display: inline-block; background: #fff; border: 2px solid var(--teal-100); color: var(--navy); border-radius: 999px; padding: .45em 1.1em; font-weight: 700; margin: 4px 0 0; }
 .pill-reembolso b { color: var(--teal-d); }
-.munis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.muni { background: #fff; border-radius: var(--r-lg); padding: 22px 14px 18px; text-align: center; text-decoration: none; color: var(--muted); box-shadow: var(--shadow-sm); border: 2px solid transparent; display: flex; flex-direction: column; align-items: center; gap: 14px; transition: transform .2s, border-color .2s, box-shadow .2s; }
-.muni:hover { transform: translateY(-4px); border-color: var(--teal-100); box-shadow: var(--shadow); }
-.muni img { height: 150px; width: auto; max-width: 100%; object-fit: contain; }
-.muni span { font-size: .85rem; line-height: 1.35; }
-.muni b { color: var(--navy); font-size: 1.05rem; }
-.muni::after { content: "Visitar sitio ↗"; font-size: .78rem; font-weight: 800; color: var(--teal-d); }
+.munis { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.muni { background: linear-gradient(135deg, var(--navy), var(--navy-2)); border-radius: var(--r-lg); padding: 20px 26px; text-decoration: none; box-shadow: var(--shadow-sm); border: 2px solid transparent; display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 110px; transition: transform .2s, border-color .2s, box-shadow .2s; }
+.muni:hover { transform: translateY(-3px); border-color: var(--teal); box-shadow: var(--shadow); }
+.muni img { height: 64px; width: auto; max-width: 70%; object-fit: contain; }
+.muni::after { content: attr(data-cta); flex: none; font-size: .82rem; font-weight: 800; color: var(--navy); background: #8FE0D7; padding: .45em 1em; border-radius: 999px; }
 .reembolso-card { background: #fff; border-radius: 32px; padding: 30px 30px 26px; box-shadow: var(--shadow); position: relative; }
 .reembolso-card::before { content: ""; position: absolute; inset: 14px -14px -14px 14px; background: var(--teal-100); border-radius: 32px; z-index: -1; }
 .rc-top { display: flex; gap: 10px; margin-bottom: 18px; }
@@ -407,9 +405,9 @@ input.is-bad, select.is-bad { border-color: var(--bad); }
   .copy-row dt { grid-column: span 2; }
   .brand img { height: 48px; }
   .munis { gap: 10px; }
-  .muni { padding: 14px 6px 12px; gap: 8px; }
-  .muni img { height: 90px; }
-  .muni::after { content: "Ver ↗"; }
+  .muni { padding: 14px 16px; min-height: 84px; }
+  .muni img { height: 46px; max-width: 62%; }
+  .muni::after { font-size: .74rem; }
   .hero-art { max-width: 250px; }
   .hero-inner { gap: 26px; padding: 34px 0 86px; }
   .hero-cta { margin: 18px 0 18px; }
