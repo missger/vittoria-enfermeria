@@ -288,7 +288,7 @@
     $("#scrollA1").innerHTML = anexoHtml("1"); $("#scrollA2").innerHTML = anexoHtml("2");
     $("#scrollA1").scrollTop = 0; $("#scrollA2").scrollTop = 0;
     $("#doneMsg").hidden = true;
-    $("#resNurse").innerHTML = `<img src="${n.foto}" alt=""><div><b>${esc(n.nombre)}</b><small>${n.genero === "m" ? "Enfermero" : "Enfermera"} universitari${n.genero === "m" ? "o" : "a"} · ${esc(n.comuna)} · ★ ${n.nota}</small></div>`;
+    $("#resNurse").innerHTML = `<img src="${n.foto}" alt=""><div><b>${esc(n.nombre)}</b><small>${n.genero === "m" ? "Enfermero" : "Enfermera"} · ${n.anios} años de trayectoria · ${esc(n.comuna)} · ★ ${n.nota}</small></div>`;
     renderStep1();
     goStep(1);
     dlg.showModal();
@@ -529,6 +529,46 @@
     $$("[data-free]", body).forEach((b) => b.onclick = () => { const r = store.reservas.find((x) => x.codigo === b.dataset.free); r.estado = "liberada"; save(); renderCoord(); renderList(); toast(`${r.codigo} liberada · la hora vuelve a estar disponible`); });
     $("[data-logout]", body).onclick = () => { sesion = null; renderEquipo(); };
   }
+
+  /* ---------------- Carrusel hero ---------------- */
+  (() => {
+    const root = $("#heroCarousel"); if (!root) return;
+    const slides = $$(".slide", root), dots = $$('.car-dots [role="tab"]', root), pauseBtn = $(".car-pause", root);
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let i = 0, timer = null, paused = reduce, hover = false;
+    function go(n) {
+      i = (n + slides.length) % slides.length;
+      slides.forEach((s, k) => {
+        const on = k === i; s.classList.toggle("is-on", on); s.setAttribute("aria-hidden", on ? "false" : "true");
+        $$("a, button", s).forEach((el) => { if (on) el.removeAttribute("tabindex"); else el.setAttribute("tabindex", "-1"); });
+      });
+      dots.forEach((d, k) => d.setAttribute("aria-selected", k === i ? "true" : "false"));
+      restart();
+    }
+    function restart() { clearInterval(timer); if (!paused && !hover) timer = setInterval(() => go(i + 1), 7000); }
+    $(".prev", root).addEventListener("click", () => go(i - 1));
+    $(".next", root).addEventListener("click", () => go(i + 1));
+    dots.forEach((d, k) => d.addEventListener("click", () => go(k)));
+    pauseBtn.addEventListener("click", () => {
+      paused = !paused; pauseBtn.textContent = paused ? "▶" : "❚❚";
+      pauseBtn.setAttribute("aria-label", paused ? "Reanudar carrusel" : "Pausar carrusel"); restart();
+    });
+    if (reduce) { pauseBtn.textContent = "▶"; pauseBtn.setAttribute("aria-label", "Reanudar carrusel"); }
+    root.addEventListener("mouseenter", () => { hover = true; restart(); });
+    root.addEventListener("mouseleave", () => { hover = false; restart(); });
+    root.addEventListener("focusin", () => { hover = true; restart(); });
+    root.addEventListener("focusout", () => { hover = false; restart(); });
+    root.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") go(i - 1); if (e.key === "ArrowRight") go(i + 1); });
+    let x0 = null, y0 = null;
+    root.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    root.addEventListener("touchend", (e) => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) go(i + (dx < 0 ? 1 : -1));
+      x0 = null;
+    });
+    go(0);
+  })();
 
   /* ---------------- Inicio ---------------- */
   renderList();

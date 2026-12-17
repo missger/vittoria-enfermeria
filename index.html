@@ -85,7 +85,7 @@
   <a class="skip" href="#principal">Saltar al contenido</a>
 
   <div class="demo-bar" role="note">
-    <strong>Propuesta de diseño</strong> · Enfermeras, fotos y datos bancarios son de ejemplo. No realices transferencias.
+    <strong>Propuesta de diseño GerLabs</strong> · Enfermeras, fotos y datos bancarios son de ejemplo. No realices transferencias.
   </div>
 
   <header class="site-header">
@@ -106,30 +106,105 @@
   </header>
 
   <main id="principal">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">Providencia · Las Condes · La Reina</p>
-          <h1>Enfermería a domicilio <span>cercana y de confianza</span></h1>
-          <p class="lead">Enfermeras universitarias que llegan a tu casa para cuidar a quienes más quieres: inyectables, cuidado del adulto mayor y del recién nacido. Elige a la enfermera disponible más cerca de ti y reserva en minutos.</p>
-          <div class="hero-cta">
-            <a href="#mapa" class="btn btn-primary btn-lg">Ver enfermeras cerca de mí</a>
-            <a href="#servicios" class="btn btn-soft btn-lg">Conocer servicios</a>
+    <!-- HERO · CARRUSEL -->
+    <section class="hero" aria-roledescription="carrusel" aria-label="Destacados de Vittoria">
+      <div class="carousel" id="heroCarousel">
+        <div class="slides">
+
+          <!-- Slide 1 -->
+          <div class="slide is-on" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
+            <div class="wrap hero-inner">
+              <div class="hero-copy">
+                <p class="eyebrow">Providencia · Las Condes · La Reina</p>
+                <h1>Enfermería a domicilio <span>cercana y de confianza</span></h1>
+                <p class="lead">Un equipo de enfermería con años de trayectoria en atención domiciliaria, elegido por su experiencia y su trato humano. Llegamos a tu casa para cuidar a quienes más quieres: inyectables, adulto mayor y recién nacido.</p>
+                <p class="pill-reembolso">✓ Servicios reembolsables con <b>Fonasa</b> e <b>Isapres</b></p>
+                <div class="hero-cta">
+                  <a href="#mapa" class="btn btn-primary btn-lg">Ver enfermeras cerca de mí</a>
+                  <a href="#servicios" class="btn btn-soft btn-lg">Conocer servicios</a>
+                </div>
+                <ul class="trust">
+                  <li><b>+1.200</b> familias nos recomiendan</li>
+                  <li><b>Hasta 22 años</b> de trayectoria</li>
+                  <li><b>Registro</b> en Superintendencia de Salud</li>
+                  <li><b>4,9 ★</b> valoración de familias</li>
+                </ul>
+              </div>
+              <div class="hero-art">
+                <div class="blob"></div>
+                <img src="img/servicios/hero.jpg" alt="Enfermera a domicilio acompañando a una paciente adulta mayor" width="1100" height="1000">
+                <div class="hero-badge">
+                  <span class="dot-live"></span>
+                  <div><b id="heroDisponibles">–</b> enfermeras con horas hoy o mañana</div>
+                </div>
+              </div>
+            </div>
           </div>
-          <ul class="trust">
-            <li><b>100%</b> enfermeras universitarias</li>
-            <li><b>Registro</b> en Superintendencia de Salud</li>
-            <li><b>4,9 ★</b> valoración de familias</li>
-          </ul>
+
+          <!-- Slide 2 -->
+          <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 3" aria-hidden="true">
+            <div class="wrap hero-inner">
+              <div class="hero-copy">
+                <p class="eyebrow">Convenios municipales</p>
+                <h2 class="h1">Trabajamos en convenio <span>con tu municipalidad</span></h2>
+                <p class="lead">Vittoria Care tiene convenios con las municipalidades de Providencia, Las Condes y La Reina para acercar la enfermería a domicilio a sus vecinos. Toca el escudo de tu comuna para conocer más.</p>
+                <div class="hero-cta">
+                  <a href="#mapa" class="btn btn-primary btn-lg">Buscar enfermera en mi comuna</a>
+                </div>
+              </div>
+              <div class="munis">
+                <a class="muni" href="https://providencia.cl/" target="_blank" rel="noopener" tabindex="-1">
+                  <img src="img/municipios/providencia.png" alt="Escudo de Providencia" width="330" height="517" loading="lazy">
+                  <span>Municipalidad de<br><b>Providencia</b></span>
+                </a>
+                <a class="muni" href="https://www.lascondes.cl/" target="_blank" rel="noopener" tabindex="-1">
+                  <img src="img/municipios/las-condes.png" alt="Escudo de Las Condes" width="330" height="258" loading="lazy">
+                  <span>Municipalidad de<br><b>Las Condes</b></span>
+                </a>
+                <a class="muni" href="https://lareina.cl/" target="_blank" rel="noopener" tabindex="-1">
+                  <img src="img/municipios/la-reina.png" alt="Escudo de La Reina" width="330" height="517" loading="lazy">
+                  <span>Municipalidad de<br><b>La Reina</b></span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 3" aria-hidden="true">
+            <div class="wrap hero-inner">
+              <div class="hero-copy">
+                <p class="eyebrow">Reembolso de prestaciones</p>
+                <h2 class="h1">Recupera parte de tu atención <span>con Fonasa o tu Isapre</span></h2>
+                <p class="lead">Nuestros servicios de enfermería a domicilio son reembolsables. Te entregamos la boleta y los documentos que necesitas para solicitarlo de forma simple.</p>
+                <div class="hero-cta">
+                  <a href="#mapa" class="btn btn-primary btn-lg">Reservar mi atención</a>
+                  <a href="#preguntas" class="btn btn-soft btn-lg">¿Cómo funciona el reembolso?</a>
+                </div>
+              </div>
+              <div class="reembolso-card">
+                <div class="rc-top">
+                  <span class="rc-chip fonasa">FONASA</span>
+                  <span class="rc-chip isapre">ISAPRES</span>
+                </div>
+                <h3>Reembolso en 3 pasos</h3>
+                <ol>
+                  <li><b>Recibe tu boleta</b> de Vittoria después de la atención.</li>
+                  <li><b>Adjunta la orden médica</b> o indicación de tu doctor.</li>
+                  <li><b>Solicita el reembolso</b> en la sucursal o web de Fonasa o tu Isapre.</li>
+                </ol>
+                <p class="rc-note">El monto reembolsado depende de tu plan de salud y su cobertura.</p>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="hero-art">
-          <div class="blob"></div>
-          <img src="img/servicios/hero.jpg" alt="Enfermera a domicilio acompañando a una paciente adulta mayor" width="1100" height="1000">
-          <div class="hero-badge">
-            <span class="dot-live"></span>
-            <div><b id="heroDisponibles">–</b> enfermeras con horas hoy o mañana</div>
-          </div>
+
+        <button class="car-btn prev" type="button" aria-label="Diapositiva anterior"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="car-btn next" type="button" aria-label="Diapositiva siguiente"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="car-dots" role="tablist" aria-label="Elegir diapositiva">
+          <button type="button" role="tab" aria-selected="true" aria-label="Enfermería a domicilio"></button>
+          <button type="button" role="tab" aria-selected="false" aria-label="Convenios municipales"></button>
+          <button type="button" role="tab" aria-selected="false" aria-label="Reembolso Fonasa e Isapres"></button>
+          <button type="button" class="car-pause" aria-label="Pausar carrusel">❚❚</button>
         </div>
       </div>
     </section>
@@ -207,7 +282,7 @@
             <h3>Cuidamos como cuidaría una mamá</h3>
             <p>En Vittoria creemos que la salud también se cuida con cariño. Por eso cada enfermera es seleccionada por su formación profesional y también por su trato humano, paciente y respetuoso.</p>
             <ul class="checks">
-              <li>Enfermeras universitarias verificables en el Registro de Prestadores Individuales de la Superintendencia de Salud.</li>
+              <li>Profesionales con trayectoria comprobada, verificables en el Registro de Prestadores Individuales de la Superintendencia de Salud.</li>
               <li>Pagas solo a la cuenta de la empresa, nunca a cuentas personales.</li>
               <li>Confidencialidad total de tu información de salud.</li>
             </ul>
@@ -223,6 +298,7 @@
         <h2 class="center">Resolvemos tus dudas</h2>
         <div class="faq">
           <details><summary>¿En qué comunas tienen enfermería a domicilio?</summary><p>Atendemos Providencia, Las Condes y La Reina. El mapa te muestra las enfermeras disponibles más cercanas a tu domicilio.</p></details>
+          <details><summary>¿Puedo pedir reembolso a Fonasa o mi Isapre?</summary><p>Sí. Nuestras atenciones son reembolsables. Después de la atención te enviamos la boleta; con ella y la orden o indicación médica puedes solicitar el reembolso en Fonasa o tu Isapre. El monto depende de tu plan y su cobertura.</p></details>
           <details><summary>¿Necesito receta para un inyectable a domicilio?</summary><p>Sí. Necesitamos una receta o indicación médica vigente, y el medicamento debe estar en el domicilio. La enfermera revisará la receta antes de administrarlo.</p></details>
           <details><summary>¿Cómo se paga y cuándo queda confirmada mi hora?</summary><p>Pagas por transferencia a la cuenta de Vittoria Care Enfermería, escribiendo tu código de reserva en el comentario, y envías el comprobante a nuestro correo de pagos. La hora queda confirmada cuando verificamos el abono en nuestra cuenta, no solo con el comprobante.</p></details>
           <details><summary>¿Puedo cancelar o cambiar mi hora?</summary><p>Sí. Con más de 24 horas de anticipación puedes reprogramar o pedir la devolución total. Con menos de 24 horas se cobra el valor completo de la atención.</p></details>

@@ -52,7 +52,7 @@ window.VITTORIA = {
   horarios: ["08:00", "10:00", "12:00", "14:00", "16:00", "18:00"],
 
   enfermeras: [
-    { id: "e1", nombre: "Camila Rojas", genero: "f", comuna: "Providencia", lat: -33.4262, lng: -70.6145, anios: 8, nota: 4.9, resenas: 124, foto: "img/enfermeras/e1.jpg", servicios: ["iny", "am", "rn"], bio: "Enfermera universitaria con experiencia en atención domiciliaria y pediatría. Le encanta enseñar a las familias." },
+    { id: "e1", nombre: "Camila Rojas", genero: "f", comuna: "Providencia", lat: -33.4262, lng: -70.6145, anios: 8, nota: 4.9, resenas: 124, foto: "img/enfermeras/e1.jpg", servicios: ["iny", "am", "rn"], bio: "Enfermera con amplia experiencia en atención domiciliaria y pediatría. Le encanta enseñar a las familias." },
     { id: "e2", nombre: "Francisca Muñoz", genero: "f", comuna: "Las Condes", lat: -33.4155, lng: -70.5930, anios: 12, nota: 4.8, resenas: 201, foto: "img/enfermeras/e2.jpg", servicios: ["iny", "am"], bio: "Especialista en geriatría y manejo de pacientes con dependencia moderada y severa." },
     { id: "e3", nombre: "Patricia Soto", genero: "f", comuna: "La Reina", lat: -33.4460, lng: -70.5560, anios: 22, nota: 5.0, resenas: 312, foto: "img/enfermeras/e3.jpg", servicios: ["iny", "am"], bio: "Más de 20 años cuidando adultos mayores. Paciente, cálida y muy prolija." },
     { id: "e4", nombre: "Matías González", genero: "m", comuna: "Providencia", lat: -33.4335, lng: -70.6230, anios: 6, nota: 4.8, resenas: 87, foto: "img/enfermeras/e4.jpg", servicios: ["iny", "am"], bio: "Enfermero con experiencia en urgencias y tratamientos inyectables domiciliarios." },
